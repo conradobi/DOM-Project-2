@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: aliceblue;
+  width: 70%;
+  height: 100vh;
+  margin: 0 auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+#color-box {
+  width: 50%;
+  height: 400px;
+  /* background-color: red; */
+  border: 2px solid black;
+}
+#change-color-btn {
+  padding: 15px;
+  background-color: orange;
+  border-style: none;
+  border-radius: 10px;
+  font-size: 18px;
+}
